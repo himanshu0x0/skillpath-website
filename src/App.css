@@ -1,0 +1,5 @@
+/*
+  All shared design tokens, layout primitives, and component styles
+  now live in index.css so every page and component pulls from one
+  source of truth. Keep this file for App-level overrides only.
+*/
